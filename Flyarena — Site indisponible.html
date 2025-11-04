@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<!-- saved from url=(0119)file:///C:/Users/phili/Documents/Fly%20arena/OneDrive/Documents/Documents/Site%20indiponible/flyarena_indisponible.html -->
+<html lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Flyarena — Site indisponible</title>
+  <meta name="description" content="Le site Flyarena.fr est actuellement indisponible. Réservez via notre lien de secours.">
+  <style>
+    :root{--bg1:#0f172a;--bg2:#0b1220;--accent:#00b4d8;--card:#0b1226}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--bg1),var(--bg2));color:#e6eef8}
+    .wrap{width:min(920px,94%);background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));border-radius:16px;padding:36px;box-shadow:0 10px 30px rgba(2,6,23,0.6);display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:center}
+    .logo-box{display:flex;align-items:center;justify-content:center}
+    .logo-box img{max-width:160px;height:auto}
+    #logo-text{display:none;font-weight:700;letter-spacing:1px;font-size:24px}
+    .content h1{margin:0 0 8px 0;font-size:28px}
+    .content p{margin:0 0 18px 0;line-height:1.45;color:rgba(230,238,248,0.9)}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{appearance:none;border:0;padding:12px 18px;border-radius:10px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:10px}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#0077b6);color:#042331}
+    .btn-ghost{background:transparent;border:1px solid rgba(230,238,248,0.08);color:rgba(230,238,248,0.9)}
+    .note{font-size:13px;color:rgba(230,238,248,0.65);margin-top:10px}
+    footer{grid-column:1/-1;margin-top:12px;font-size:12px;color:rgba(230,238,248,0.55);display:flex;justify-content:space-between;align-items:center}
+    .icon{width:18px;height:18px}
+    @media (max-width:720px){.wrap{grid-template-columns:1fr;gap:18px;padding:22px}.logo-box{order:-1}}
+  </style>
+</head>
+<body>
+  <main class="wrap" role="main" aria-labelledby="page-title">
+    <div class="logo-box">
+      <img id="logo" src="./Flyarena — Site indisponible_files/logo.png" alt="Logo Flyarena" onerror="this.style.display=&#39;none&#39;;document.getElementById(&#39;logo-text&#39;).style.display=&#39;block&#39;" style="display: none;">
+      <div id="logo-text" style="display: block;">FLYARENA</div>
+    </div>
+
+    <div class="content">
+      <h1 id="page-title">Site temporairement indisponible</h1>
+      <p>Nous effectuons actuellement une maintenance ou rencontrons un problème technique. Nous travaillons à rétablir le service le plus rapidement possible.</p>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="http://flyarena.qweekle.com/shop/flyarena/booking?lang=fr" target="_blank" rel="noopener noreferrer" aria-label="Réserver maintenant">Réserver maintenant</a>
+        <a class="btn btn-ghost" href="http://flyarena.fr/" aria-label="Accueil">Retour à l'accueil</a>
+      </div>
+
+      <div class="note">Si vous avez besoin d'assistance urgente, contactez-nous via <a href="mailto:hello@flyarena.fr" style="color:inherit;text-decoration:underline">hello@flyarena.fr</a>.</div>
+
+      <footer>
+        <span>Nous nous excusons pour la gêne occasionnée.</span>
+        <span id="ts">Mis à jour : <time id="time">4 novembre 2025 à 04:40</time></span>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    const t = new Date();
+    document.getElementById('time').textContent = t.toLocaleString('fr-FR', {year:'numeric',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit'});
+  </script>
+
+
+</body></html>
